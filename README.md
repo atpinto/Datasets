@@ -51,47 +51,51 @@ df <- read_excel(tmp)
 - `RM1/` — datasets for *Regression Modelling for Biostatistics 1*
 - Root-level files — shared/general teaching datasets (SPSS/CSV)
 
+Every dataset below has a matching `.md` file (same name, next to the data)
+with a short description and a full variable-by-variable data dictionary —
+follow the link in the table.
+
 ## Contents
 
 ### RM1/
 
-| File | Format |
-|---|---|
-| all_replicates.dta | Stata |
-| assumptions.csv | CSV |
-| birth.csv / birth.dta | CSV / Stata |
-| bmd_drug.csv | CSV |
-| brain_all.dta | Stata |
-| hers_small.dta | Stata |
-| hers_subset.csv / hers_subset.dta | CSV / Stata |
-| hers_subset_old.dta | Stata |
-| hersdata.csv / hersdata.dta / hersdata.xls | CSV / Stata / Excel |
-| het.csv / het.dta | CSV / Stata |
-| infarct.csv / infarct.dta | CSV / Stata |
-| lowbwt.csv | CSV |
-| lung.csv | CSV |
-| lungfun.csv / lungfun.dta | CSV / Stata |
-| lupus_reg.csv | CSV |
-| medcare.csv / medcare.dta | CSV / Stata |
-| SBI.csv | CSV |
-| test_data.dta | Stata |
-| triceps.csv / triceps.dta | CSV / Stata |
-| wcgs.csv / wcgs.dta | CSV / Stata |
+| Dataset | File(s) | Format | Dictionary |
+|---|---|---|---|
+| HERS (full cohort) | hersdata.csv / .dta / .xls | CSV / Stata / Excel | [hersdata.md](RM1/hersdata.md) |
+| HERS (276-row subsample) | hers_subset.csv / .dta, hers_subset_old.dta | CSV / Stata | [hers_subset.md](RM1/hers_subset.md) |
+| HERS (10-row toy subset) | hers_small.dta | Stata | [hers_small.md](RM1/hers_small.md) |
+| WCGS | wcgs.csv / .dta | CSV / Stata | [wcgs.md](RM1/wcgs.md) |
+| Birth outcomes | birth.csv / .dta | CSV / Stata | [birth.md](RM1/birth.md) |
+| Triceps skinfold vs age | triceps.csv / .dta | CSV / Stata | [triceps.md](RM1/triceps.md) |
+| Lung function (children) | lungfun.csv / .dta | CSV / Stata | [lungfun.md](RM1/lungfun.md) |
+| FEV, age & smoking | lung.csv | CSV | [lung.md](RM1/lung.md) |
+| Medical care utilization | medcare.csv / .dta | CSV / Stata | [medcare.md](RM1/medcare.md) |
+| Oral contraceptives & MI | infarct.csv / .dta | CSV / Stata | [infarct.md](RM1/infarct.md) |
+| Simulated heteroscedasticity | het.csv / .dta | CSV / Stata | [het.md](RM1/het.md) |
+| Simulated assumptions exercise | assumptions.csv | CSV | [assumptions.md](RM1/assumptions.md) |
+| Bootstrap replicate coefficients | all_replicates.dta | Stata | [all_replicates.md](RM1/all_replicates.md) |
+| Brain vs body weight (62 species) | brain_all.dta | Stata | [brain_all.md](RM1/brain_all.md) |
+| Bone density in lupus | lupus_reg.csv | CSV | [lupus_reg.md](RM1/lupus_reg.md) |
+| Serious bacterial infection | SBI.csv | CSV | [SBI.md](RM1/SBI.md) |
+| Bone density & medication (teaching subset) | bmd_drug.csv | CSV | [bmd_drug.md](RM1/bmd_drug.md) |
+| Tiny toy regression | test_data.dta | Stata | [test_data.md](RM1/test_data.md) |
 
 ### Root
 
-| File | Format |
-|---|---|
-| alcohol.sav | SPSS |
-| bmd_drug.sav / BMD_weight.sav / BMD2.sav | SPSS |
-| chd.sav | SPSS |
-| Dev3yr.sav | SPSS |
-| egfr.csv / EGFR.sav | CSV / SPSS |
-| fat.csv / fat.sav | CSV / SPSS |
-| hers_subset.sav | SPSS |
-| lowbwt.sav | SPSS |
-| score2013.csv / score2013.sav | CSV / SPSS |
-| tas_child.sav / tas_child2.sav | SPSS |
-| tas_tad.csv / tas_tad.sav | CSV / SPSS |
-| UCIP_PRISM.csv / UCIP_PRISM.sav | CSV / SPSS |
-| UIS.csv / UIS.sav | CSV / SPSS |
+| Dataset | File(s) | Format | Dictionary |
+|---|---|---|---|
+| Low birth weight (Hosmer & Lemeshow) | lowbwt.sav (+ RM1/lowbwt.csv) | SPSS / CSV | [lowbwt.md](lowbwt.md) |
+| UIS drug treatment (Hosmer & Lemeshow) | UIS.csv / .sav | CSV / SPSS | [UIS.md](UIS.md) |
+| CHD vs age (Hosmer & Lemeshow) | chd.sav | SPSS | [chd.md](chd.md) |
+| Body fat % (Johnson 1996) | fat.csv / .sav | CSV / SPSS | [fat.md](fat.md) |
+| Maternal alcohol & pregnancy outcome | alcohol.sav | SPSS | [alcohol.md](alcohol.md) |
+| Bone densitometry cohort | bmd_drug.sav, BMD_weight.sav, BMD2.sav | SPSS | [bmd_study.md](bmd_study.md) |
+| Child development at 3 years | Dev3yr.sav | SPSS | [Dev3yr.md](Dev3yr.md) |
+| Kidney transplant eGFR follow-up | egfr.csv / EGFR.sav | CSV / SPSS | [egfr.md](egfr.md) |
+| PICU severity score (score2013) | score2013.csv / .sav | CSV / SPSS | [score2013.md](score2013.md) |
+| School children BP & body composition | tas_child.sav, tas_child2.sav | SPSS | [tas_child.md](tas_child.md) |
+| Blood pressure vs age/weight | tas_tad.csv / .sav | CSV / SPSS | [tas_tad.md](tas_tad.md) |
+| PRISM score & PICU length of stay | UCIP_PRISM.csv / .sav | CSV / SPSS | [UCIP_PRISM.md](UCIP_PRISM.md) |
+
+Also present: `hers_subset.sav` at the repository root — a duplicate of the
+HERS 276-row subsample described in [RM1/hers_subset.md](RM1/hers_subset.md).
