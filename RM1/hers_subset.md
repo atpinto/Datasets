@@ -5,10 +5,10 @@
 
 ## Description
 
-A random 10% subsample of 276 women from the Heart and Estrogen/progestin
-Replacement Study (HERS), a randomised, double-blind, placebo-controlled trial
-of hormone therapy (estrogen plus progestin) for preventing further coronary
-heart disease events in 2,763 postmenopausal women with established coronary
+This is a 10% random sample of HERS: 276 of the 2,763 women in the Heart and
+Estrogen/progestin Replacement Study. HERS was a randomised, double-blind, placebo-controlled
+trial of hormone therapy (estrogen plus progestin) for preventing further
+coronary heart disease events in postmenopausal women with established coronary
 disease. The full cohort is described in `hersdata.md`. The sample was drawn in
 Stata from `hersdata.dta` with `set seed 90896` followed by `sample 10`, so the
 same 276 women can be reproduced from the full data. It is used in
